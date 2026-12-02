@@ -30,7 +30,7 @@ Each demo is a working site for a fictional business, with a real AI assistant y
 
 | Demo | What it shows |
 |---|---|
-| Lumina Dental *(coming soon)* | Dental clinic site with an AI receptionist that answers questions and sends appointment requests to the team |
+| [Lumina Dental](https://alex-ventures.github.io/lumina-dental/) | Dental clinic site with an AI receptionist and live calendar booking: patients pick a free time, the owner confirms with one tap, and the patient gets a calendar invite |
 
 ## Work with me
 
