@@ -34,4 +34,7 @@ Each demo is a working site for a fictional business, with a real AI assistant y
 
 ## Work with me
 
-Want to see what this could look like for your business? Book a free 1:1 business breakdown *(link coming soon)*.
+Want to see what this could look like for your business?
+
+- 💬 Message me on Instagram: [@alex.ventures1](https://www.instagram.com/alex.ventures1/)
+- 📅 Free 1:1 business breakdown *(booking link coming soon)*
