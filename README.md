@@ -31,6 +31,7 @@ Each demo is a working site for a fictional business, with a real AI assistant y
 | Demo | What it shows |
 |---|---|
 | [Lumina Dental](https://alex-ventures.github.io/lumina-dental/) | Dental clinic site with an AI receptionist and live calendar booking: patients pick a free time, the owner confirms with one tap, and the patient gets a calendar invite |
+| [Perla Nail Atelier](https://alex-ventures.github.io/perla/) | Nail salon site with an AI assistant that suggests styles, reads reference photos and books across five artist calendars; the owner confirms with one tap, and the client gets an email and a calendar invite |
 
 ## Work with me
 
