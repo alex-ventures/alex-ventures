@@ -32,6 +32,7 @@ Each demo is a working site for a fictional business, with a real AI assistant y
 |---|---|
 | [Lumina Dental](https://alex-ventures.github.io/lumina-dental/) | Dental clinic site with an AI receptionist and live calendar booking: patients pick a free time, the owner confirms with one tap, and the patient gets a calendar invite |
 | [Perla Nail Atelier](https://alex-ventures.github.io/perla/) | Nail salon site with an AI assistant that suggests styles, reads reference photos and books across five artist calendars; the owner confirms with one tap, and the client gets an email and a calendar invite |
+| [Level 72](https://alex-ventures.github.io/level-72/) | Real estate site for a single Dubai tower: the floors open as you scroll, visitors build their residence (layout, floor, view, interior style) with live prices, and an AI assistant finds one for their budget and books a viewing in a live calendar |
 
 ## Work with me
 
